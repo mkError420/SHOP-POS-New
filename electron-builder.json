@@ -1,0 +1,55 @@
+{
+  "appId": "com.pharmacy.pos",
+  "productName": "Pharmacy POS",
+  "directories": {
+    "output": "dist",
+    "buildResources": "build"
+  },
+  "files": [
+    "dist/**/*",
+    "node_modules/**/*",
+    "package.json",
+    "basic-main.js"
+  ],
+  "extraMetadata": {
+    "main": "basic-main.js"
+  },
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64", "ia32"]
+      },
+      {
+        "target": "portable",
+        "arch": ["x64", "ia32"]
+      }
+    ],
+    "icon": "assets/icon.ico",
+    "requestedExecutionLevel": "asInvoker",
+    "publisherName": "Pharmacy POS"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "allowElevation": true,
+    "installerIcon": "assets/icon.ico",
+    "uninstallerIcon": "assets/icon.ico",
+    "installerHeaderIcon": "assets/icon.ico",
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Pharmacy POS",
+    "include": "build/installer.nsh"
+  },
+  "portable": {
+    "artifactName": "Pharmacy-POS-Portable-${version}.${ext}"
+  },
+  "publish": {
+    "provider": "github",
+    "owner": "pharmacy-pos",
+    "repo": "pharmacy-pos-desktop"
+  },
+  "compression": "maximum",
+  "removePackageScripts": true,
+  "npmRebuild": false
+}

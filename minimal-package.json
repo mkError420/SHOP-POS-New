@@ -1,0 +1,12 @@
+{
+  "name": "pharmacy-pos-minimal",
+  "version": "1.0.0",
+  "description": "Pharmacy POS Minimal",
+  "main": "basic-main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^22.0.0"
+  }
+}
